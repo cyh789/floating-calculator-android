@@ -13,7 +13,7 @@
 ## 디렉터리
 
 ```text
-AI_MOBILE_APP/어플/계산기/
+floating-calculator-android/
 ├─ AGENTS.md                    # 이후 작업을 위한 공통 지침
 ├─ README.md                    # 설치 및 사용 안내
 ├─ app/
@@ -45,7 +45,7 @@ AI_MOBILE_APP/어플/계산기/
 
 `.gradle/`, 루트 `build/`, `app/build/`는 Gradle이 필요할 때 만드는 생성 폴더다.
 참고 APK, 보관 첨부본, 배포 파일 및 미리보기는 로컬에서 보존하고 Git 추적 대상에서는 제외한다.
-Git 저장소는 `AI_MOBILE_APP` 루트에서 통합 관리한다. 앱 폴더에 별도 저장소를 만들지 않는다.
+명령은 이 저장소 루트에서 실행합니다.
 
 ## 소스 역할
 
@@ -82,7 +82,6 @@ compact 패널의 중복 제목과 %·거듭제곱 행을 제외하고 상하 �
 로컬 복사본을 사용하는 권장 실행 방법은 다음과 같다.
 
 ```powershell
-Set-Location -LiteralPath 'D:\workspace_ai\AI_MOBILE_APP\어플\계산기'
 ./tools/Build-Local.ps1
 ```
 
@@ -103,7 +102,6 @@ SDK 위치가 바뀌면 `local.properties`의 `sdk.dir` 또는 `ANDROID_HOME`을
 | `.tools/gradle-home/` | Gradle 8.11.1 배포본과 Maven 의존성 캐시 |
 | `.tools/robolectric/` | API 34 런타임 JAR·메타데이터, 오프라인 테스트 의존성 |
 | `.tools/android-user/debug.keystore` | 기존 개발용 서명 키. Git·소스 ZIP에서 제외하고 유지 |
-| `references/archive/workspaces/` | 이전 AI_CALCUL_APP·pip 작업본과 당시 보고서 |
 | `references/archive/attachments/` | 이전 첨부본. 현재 입력은 `references/apk/` 사용 |
 | `references/archive/releases/` | 과거 APK·갱신 전 소스 ZIP, 최신 설치본과 구분 |
 | `references/analysis/` | 과거 최종·단독 보관 검증 원문. 당시 내용은 수정하지 않음 |
@@ -212,5 +210,3 @@ Copy-Item -LiteralPath 'app\build\outputs\apk\debug\app-debug.apk' `
 ## 2026-11-06 더 작은 창
 
 1.0.4는 최소160×280dp, 큰 글꼴은 폭160×fontScale와 높이62+218×fontScale(dp) 이상으로 제한한다. 좁은 창에서 도구줄20dp·표시부52dp와 줄인 여백을 사용한다. 기존 크기/불투명도는 유지하고 표시·리사이즈 때 같은 하한을 적용한다. 숫자/주요 연산 14sp 이상, 기본 5행 전체 표시, 오류·공학 스크롤·1.5배 글꼴 회귀를 포함한54개 테스트 및 Lint0 통과. 증거: build/verification/smaller-overlay-2026-11-06/. 스크린샷은 Robolectric 렌더이며 실제 S25 Ultra 검증은 아니다.
-
-FreeLLMAPI를 먼저 호출했다. 두 초안은 출력 한도로 미완료, 축소한 세 번째 요청(north)은 성공했다. 고정 영역까지 확대하는 계산안은 로컬 통합 시 수정했다. 경로 north=openrouter/cohere/north-mini-code:free, 재시도 nemotron=kilo/nvidia/nemotron-3.5-lightning:free. 합계 입력10952/출력8938/전체19890토큰(성공846 포함). Codex 지시·통합·검증 사용량은 별도다.

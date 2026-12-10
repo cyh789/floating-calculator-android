@@ -145,4 +145,4 @@ C15F5895B32F7EC167666AE84D63F267A2739DAD974091E7130A1375C55B79B0
 - versionCode5, 테스트54개 실패/오류0, Lint0, assembleDebug/testDebugUnitTest/lintDebug 통과.
 - 최소160×280dp, 숫자/주요 연산14sp 이상과 오류 화면·큰 글꼴 한도 검증. 기본 면적 대비 약56%, 이전 최소 대비 약75%.
 - SHA256: AC050CA47A2BF9C4A4EAA947AA755FA95C85348AD1B563187C5207E8B8FE576B. 서명은1.0.3과 동일, zipalign 통과.
-- 설치용 보관: 최신버전/계산기/FloatingCalculator-1.0.4-debug.apk 및 배포정보.json(저장소 루트 기준). 실제 Galaxy S25 Ultra 미연결/미검증.
+- Galaxy S25 Ultra 실기기 검증은 아직 진행하지 않았다.

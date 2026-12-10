@@ -19,7 +19,7 @@
 - `references/apk/`: 원본 참고 APK. `references/archive/`: 이전 첨부본 보관.
 - `references/analysis/`: 과거 검증 증거. 이전 배포본은 `references/archive/releases/`에 보관합니다.
 
-`app/src/main/java`·`res`와 `app/src/test/java`는 [Android 기본 소스 구조](https://developer.android.com/build/android-build-structure)를 따릅니다. 오토클릭과 소스·테스트 및 관리 폴더 경로를 맞추며, 계산기 소스는 이미 이 경로에 있어 이동하지 않았습니다. `tools/`는 실행 스크립트, `.tools/`는 Git에 넣지 않는 로컬 SDK·JDK·키를 보관하는 이 저장소의 규칙입니다. 계산기는 Gradle 설정과 wrapper를 그대로 사용합니다.
+`app/src/main/java`·`res`와 `app/src/test/java`는 [Android 기본 소스 구조](https://developer.android.com/build/android-build-structure)를 따릅니다. `tools/`는 실행 스크립트, `.tools/`는 Git에 넣지 않는 로컬 SDK·JDK·키를 보관하는 이 저장소의 규칙입니다. 계산기는 Gradle 설정과 wrapper를 그대로 사용합니다.
 
 ## 설치 및 사용
 
@@ -109,7 +109,7 @@ Robolectric의 Android 14/API 34 런타임에서 화면 렌더링, 두 화면의
 
 ## 작업 이어가기
 
-- [작업 기록](작업기록.md): 이전 채팅의 완료 내용, 위치 이전 기록과 다음 검증 항목.
+- [작업 기록](작업기록.md): 버전별 주요 변경 사항.
 
 
-1.0.4는 작은 창에서 숫자·주요 연산 글자 14sp 이상을 유지하며 글꼴 배율이 크면 최소 창도 확대합니다. 기본 면적(224×360dp)의 약 56%까지 줄이며 이전 최소 면적(200×300dp)보다 약 25% 작습니다. 가로·세로 각각 절반은 입력 가독성 때문에 허용하지 않습니다. 설치용 복사본은 저장소 루트 `최신버전/계산기/`에도 보관합니다. 갤럭시 S25 울트라 실제 기기 검증은 아직입니다.
+1.0.4는 작은 창에서 숫자·주요 연산 글자 14sp 이상을 유지하며 글꼴 배율이 크면 최소 창도 확대합니다. 기본 면적(224×360dp)의 약 56%까지 줄이며 이전 최소 면적(200×300dp)보다 약 25% 작습니다. 가로·세로 각각 절반은 입력 가독성 때문에 허용하지 않습니다. 갤럭시 S25 울트라 실제 기기 검증은 아직입니다.
