@@ -1,0 +1,9 @@
+// 로컬에 보관한 Robolectric Android 런타임으로 테스트한다.
+gradle.projectsEvaluated {
+    gradle.rootProject.allprojects { project ->
+        project.tasks.withType(Test).configureEach {
+            systemProperty 'robolectric.offline', 'true'
+            systemProperty 'robolectric.dependency.dir', new File(gradle.rootProject.rootDir, '.tools/robolectric').absolutePath
+        }
+    }
+}

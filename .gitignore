@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+.tools/
+references/apk/*.apk
+references/archive/
+dist/*.apk
+dist/*.zip
+dist/previews/
+references/analysis/final-check-2026-10-18/
+references/analysis/portability-check/
+references/analysis/portability-verification.json
